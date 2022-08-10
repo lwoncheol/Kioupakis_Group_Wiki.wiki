@@ -6,7 +6,7 @@
 
 # 0. Overview
 
-- From scf, nscf, or bands calculations, we can obtain DFT wave function files stored in [`prefix](http://prefix.save).[save](http://prefix.save)` folder. For 3D wave function plot, we use `pp.x` executable. Output files can be directly read by VESTA
+- From scf, nscf, or bands calculations, we can obtain DFT wave function files stored in `prefix.save` folder. For 3D wave function plot, we use `pp.x` executable. Output files can be directly read by VESTA
 - Next, we obtain the wavefunction plot along z-axis by averaging over xy-plane
 - For the detailed description for each flag of pp.x, check: [https://www.quantum-espresso.org/Doc/INPUT_PP.html](https://www.quantum-espresso.org/Doc/INPUT_PP.html)
 

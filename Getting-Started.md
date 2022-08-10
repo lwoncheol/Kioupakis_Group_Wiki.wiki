@@ -1,7 +1,10 @@
 
 <aside>
-💡 These instructions cover how to write a basic input script for a Quantum Espresso calculation.
 
+---
+ℹ️  These instructions cover how to converge input parameters for a Quantum Espresso calculation.
+
+---
 </aside>
 
 # 0. Overview

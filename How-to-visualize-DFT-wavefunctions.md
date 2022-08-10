@@ -1,4 +1,3 @@
-# How to visualize DFT wavefunctions (1D)
 
 <aside>
 💡 These instructions cover how to plot DFT wavefunctions obtained by scf/nscf/bands calculations along z-direction.
